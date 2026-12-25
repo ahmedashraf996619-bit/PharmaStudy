@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08795b">
+  <meta name="description" content="PharmaStudy is an educational drug library, flashcard workspace and quiz for pharmacy students.">
+  <title>PharmaStudy | Pharmacy learning workspace</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="PharmaStudy home">
+        <span class="brand-mark" data-icon="brand"></span>
+        <span><strong>PharmaStudy</strong><small>Learning workspace</small></span>
+      </a>
+      <div class="nav-caption">WORKSPACE</div>
+      <nav id="navigation"></nav>
+      <div class="sidebar-note">
+        <span class="note-icon" data-icon="graduation"></span>
+        <strong>MSA University</strong>
+        <span>Faculty of Pharmacy</span>
+      </div>
+    </aside>
+    <button class="scrim" id="scrim" aria-label="Close navigation" hidden></button>
+    <div class="page">
+      <header class="topbar">
+        <div class="top-left">
+          <button id="menu-toggle" class="icon-button menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar" data-icon="menu"></button>
+          <span class="mobile-brand">PharmaStudy</span>
+          <span class="breadcrumb">Workspace <span aria-hidden="true">/</span> <strong id="current-page">Overview</strong></span>
+        </div>
+        <div class="workspace-chip"><span data-icon="book"></span><span>CS100 workspace</span></div>
+        <span class="mobile-page" id="mobile-page">Overview</span>
+      </header>
+      <main id="main" tabindex="-1"></main>
+      <footer class="footer"><span>PharmaStudy · CS100</span><span>For educational purposes only. Not medical advice.</span></footer>
+    </div>
+  </div>
+  <dialog id="drug-dialog" aria-labelledby="dialog-title"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript">Please enable JavaScript to use PharmaStudy.</p></noscript>
+</body>
+</html>

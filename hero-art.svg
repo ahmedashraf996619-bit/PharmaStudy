@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 250" fill="none">
+  <defs>
+    <linearGradient id="green" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#075a43"/><stop offset=".18" stop-color="#21b489"/><stop offset=".37" stop-color="#62e0b6"/><stop offset=".56" stop-color="#18a778"/><stop offset=".84" stop-color="#087756"/><stop offset="1" stop-color="#064e3b"/>
+    </linearGradient>
+    <linearGradient id="pearl" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#a6cfc1"/><stop offset=".15" stop-color="#e0f4eb"/><stop offset=".38" stop-color="#fff"/><stop offset=".64" stop-color="#eaf8f1"/><stop offset=".88" stop-color="#b7dacb"/><stop offset="1" stop-color="#8cbca9"/>
+    </linearGradient>
+    <radialGradient id="halo"><stop stop-color="#c2f4dc" stop-opacity=".95"/><stop offset="1" stop-color="#dff7e9" stop-opacity="0"/></radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="shadow" x="-30%" y="-50%" width="160%" height="210%"><feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#07543a" flood-opacity=".24"/></filter>
+  </defs>
+  <ellipse cx="223" cy="130" rx="190" ry="120" fill="url(#halo)"/>
+  <g stroke="#69b99a" stroke-opacity=".36" stroke-width="1">
+    <ellipse cx="222" cy="127" rx="166" ry="69" transform="rotate(-17 222 127)"/>
+    <ellipse cx="222" cy="127" rx="145" ry="53" transform="rotate(-17 222 127)" stroke-dasharray="4 5"/>
+    <path d="M41 162l21-12 20 12v23l-20 12-21-12z M82 162l20-12 20 12v23l-20 12-20-12 M310 40l16-9 16 9v19l-16 9-16-9z M342 40l16-9 16 9v19l-16 9-16-9"/>
+  </g>
+  <g fill="#38a67c"><circle cx="73" cy="90" r="3"/><circle cx="354" cy="171" r="4"/><circle cx="289" cy="37" r="2.5"/><circle cx="125" cy="204" r="2"/></g>
+  <ellipse cx="226" cy="205" rx="87" ry="13" fill="#246f53" opacity=".18" filter="url(#blur)"/>
+  <g transform="translate(218 119) rotate(-31)" filter="url(#shadow)">
+    <path d="M0-39h-76a39 39 0 0 0 0 78H0z" fill="url(#green)"/>
+    <path d="M0-39h76a39 39 0 0 1 0 78H0z" fill="url(#pearl)"/>
+    <path d="M0-38v76" stroke="#4c9c7e" stroke-opacity=".7" stroke-width="2"/>
+    <path d="M-93-21c7-8 17-11 29-11h48" stroke="#d8fff0" stroke-opacity=".52" stroke-width="5" stroke-linecap="round"/>
+    <path d="M17-30h53c13 0 25 5 32 13" stroke="white" stroke-opacity=".7" stroke-width="5" stroke-linecap="round"/>
+    <path d="M-91 19c5 5 12 8 22 9" stroke="#063d2e" stroke-opacity=".22" stroke-width="3" stroke-linecap="round"/>
+    <path d="M3-35v70" stroke="white" stroke-opacity=".3" stroke-width="2"/>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "name": "pharmastudy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static pharmacy study workspace for CS100",
+  "scripts": {
+    "test": "node tests/browser.cjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}
