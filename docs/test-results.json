@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-25T12:57:19.776Z",
+  "browser": "Chromium 159.0.8154.108 via Playwright Core",
+  "results": [
+    {
+      "name": "Home and navigation",
+      "status": "pass"
+    },
+    {
+      "name": "Drug data and question structure",
+      "status": "pass"
+    },
+    {
+      "name": "Overview quick links and profile preview",
+      "status": "pass"
+    },
+    {
+      "name": "Library search, category and empty state",
+      "status": "pass"
+    },
+    {
+      "name": "Drug profile and reference links",
+      "status": "pass"
+    },
+    {
+      "name": "Flashcard flip, navigation and status persistence",
+      "status": "pass"
+    },
+    {
+      "name": "Quiz answers, explanations and 29/30 scoring",
+      "status": "pass"
+    },
+    {
+      "name": "Restart, perfect score and best score",
+      "status": "pass"
+    },
+    {
+      "name": "Mobile menu and responsive layout",
+      "status": "pass"
+    },
+    {
+      "name": "Browser console and runtime errors",
+      "status": "pass"
+    }
+  ]
+}
